@@ -7,7 +7,7 @@
     - The constraints in TECH_STACK.md are satisfied and the checks defined there pass.
     - CI runs the checks on every Node version defined in TECH_STACK.md.
 
-- [ ] T-002 Build image URLs from settings with the direct function
+- [x] T-002 Build image URLs from settings with the direct function
   - Satisfies: PRODUCT_SPEC.md FR-001, FR-002, FR-004–FR-012
   - External boundary: no
   - Acceptance criteria:
