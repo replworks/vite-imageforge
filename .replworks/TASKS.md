@@ -15,7 +15,7 @@
     - Options override environment values, and an empty service counts as unset.
     - Unit tests pass.
 
-- [ ] T-003 Rewrite JSX elements that carry DSL Tokens
+- [x] T-003 Rewrite JSX elements that carry DSL Tokens
   - Satisfies: PRODUCT_SPEC.md FR-013–FR-019, FR-021–FR-023, FR-025, ERR-002
   - External boundary: no
   - Acceptance criteria:
