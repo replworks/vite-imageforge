@@ -53,8 +53,9 @@ Image Forge reads images from your deployed site, so it cannot resize images tha
 | `if-fill`, `if-crop`                      | Fill the size            |
 | `if-fit-auto`                             | Let Image Forge choose   |
 | `if-webp`, `if-avif`, `if-jpeg`, `if-png` | Output format            |
-| `if-auto`                                 | Format by the browser    |
+| `if-auto`                                 | Default format           |
 
+- Without a format class, Image Forge returns WebP. SVG images stay SVG.
 - Write the classes in `className="..."`, or as plain strings in `cn()`, `clsx()`, or `twMerge()`: `className={cn("size-6 if-w-96", active && "ring")}`. Classes in variables or conditions are not read.
 - They work on any component that passes `src` to an image.
 - Only a `src` that starts with a single `/` changes. Full URLs, `data:` URLs, and empty values stay as they are.
