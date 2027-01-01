@@ -22,7 +22,7 @@
     - AC-005, AC-007, AC-014, AC-016, and AC-017 pass on source text.
     - Unit tests pass.
 
-- [ ] T-004 Resize images in a Vite application
+- [x] T-004 Resize images in a Vite application
   - Satisfies: PRODUCT_SPEC.md FR-001–FR-003, FR-007, FR-013–FR-024, ERR-001
   - External boundary: no
   - Acceptance criteria:
